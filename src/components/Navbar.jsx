@@ -49,7 +49,7 @@ const Navbar = ({ categories, activeCategory, setActiveCategory, searchTerm, set
                     className="logo"
                     onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
                 >
-                    LARRY<span>CHICKEN</span>
+                    122
                 </motion.div>
 
                 {/* Desktop Links */}

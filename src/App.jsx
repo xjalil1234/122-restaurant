@@ -56,7 +56,7 @@ function App() {
                             <span> {activeCategory === "Tous" ? "Menu" : ""}</span>
                         </h2>
                         <p className="section-subtitle">
-                            Séléctionnez une catégorie dans la barre de navigation pour filtrer les délices de Larry.
+                            Séléctionnez une catégorie dans la barre de navigation pour filtrer les délices de 122.
                         </p>
                     </motion.div>
 

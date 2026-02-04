@@ -28,7 +28,7 @@ export const menuItems = [
     {
         id: 4,
         name: "Gringo",
-        description: "Poulet pané, fromage, sauce lary, sauce fromagère, oignon, poivron, salade, tomate",
+        description: "Poulet pané, fromage, sauce 122, sauce fromagère, oignon, poivron, salade, tomate",
         price: 650,
         category: "Sandwich / Tacos",
         image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&auto=format&fit=crop"
@@ -36,7 +36,7 @@ export const menuItems = [
     {
         id: 5,
         name: "Super Crunch",
-        description: "Poulet pané, fromage, sauce lary, sauce fromagère, salade, tomate",
+        description: "Poulet pané, fromage, sauce 122, sauce fromagère, salade, tomate",
         price: 600,
         category: "Sandwich / Tacos",
         image: "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=800&auto=format&fit=crop"
@@ -44,7 +44,7 @@ export const menuItems = [
     {
         id: 6,
         name: "Dallas",
-        description: "Viande hachée, fromage, sauce lary, sauce fromagère, frites, salade, tomate",
+        description: "Viande hachée, fromage, sauce 122, sauce fromagère, frites, salade, tomate",
         price: 700,
         category: "Sandwich / Tacos",
         image: "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=800&auto=format&fit=crop"
@@ -52,7 +52,7 @@ export const menuItems = [
     {
         id: 7,
         name: "Mixte",
-        description: "Poulet pané + viande hachée, fromage, sauce lary, sauce fromagère, salade, tomate",
+        description: "Poulet pané + viande hachée, fromage, sauce 122, sauce fromagère, salade, tomate",
         price: 750,
         category: "Sandwich / Tacos",
         image: "https://images.unsplash.com/photo-1521305916504-4a1121188589?w=800&auto=format&fit=crop"
@@ -61,7 +61,7 @@ export const menuItems = [
     {
         id: 8,
         name: "Cheese Burger",
-        description: "Beef, cheese, special Larry sauce",
+        description: "Beef, cheese, special 122 sauce",
         price: 500,
         category: "Plats",
         image: "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=800&auto=format&fit=crop"

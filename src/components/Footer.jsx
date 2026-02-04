@@ -8,7 +8,7 @@ const Footer = () => {
             <div className="container footer-grid">
                 <div className="footer-info">
                     <div className="logo footer-logo">
-                        LARRY<span>CHICKEN</span>
+                        122
                     </div>
                     <p className="footer-desc">
                         Le meilleur poulet croustillant en ville. Une expérience street-food unique qui va éveiller vos papilles.
@@ -40,7 +40,7 @@ const Footer = () => {
                 </div>
             </div>
             <div className="footer-bottom">
-                <p>&copy; 2026 Larry Chicken. Tous droits réservés.</p>
+                <p>&copy; 2026 122. Tous droits réservés.</p>
             </div>
         </footer>
     );
